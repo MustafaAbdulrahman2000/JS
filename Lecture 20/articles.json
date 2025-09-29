@@ -1,0 +1,37 @@
+[
+    {
+        "articleId" : 1,
+        "articleAuthor" : "author1",
+        "articleCategory" : "category1",
+        "articleTitle" : "title1",
+        "articleContent" : "content1"
+    },
+    {
+        "articleId" : 2,
+        "articleAuthor" : "author2",
+        "articleCategory" : "category2",
+        "articleTitle" : "title2",
+        "articleContent" : "content2"
+    },
+    {
+        "articleId" : 3,
+        "articleAuthor" : "author3",
+        "articleCategory" : "category3",
+        "articleTitle" : "title3",
+        "articleContent" : "content3"
+    },
+    {
+        "articleId" : 4,
+        "articleAuthor" : "author4",
+        "articleCategory" : "category4",
+        "articleTitle" : "title4",
+        "articleContent" : "content4"
+    },
+    {
+        "articleId" : 5,
+        "articleAuthor" : "author5",
+        "articleCategory" : "category5",
+        "articleTitle" : "title5",
+        "articleContent" : "content5"
+    }
+]
